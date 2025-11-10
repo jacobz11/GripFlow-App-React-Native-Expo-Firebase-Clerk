@@ -1,0 +1,51 @@
+eas build -p android --profile preview
+
+require("./../assets/images/handstand.jpg")
+
+        <Tabs.Screen
+          name="explore"
+          options={{
+            tabBarLabel: strings.tabs.explore,
+            tabBarIcon: ({ color }) => (
+              <Ionicons name="search" size={24} color={color} />
+            ),
+          }}
+        />
+
+  <BlurView
+    intensity={25}
+    experimentalBlurMethod="dimezisBlurView"
+    style={styles.blurView}
+  ></BlurView>
+
+    tabBarStyle: {
+    position: "absolute",
+    elevation: 0,
+    backgroundColor: "transparent",
+    borderTopWidth: 0,
+    height: Platform.OS === "android" ? 65 : 75,
+    paddingBottom: Platform.OS === "android" ? 15 : 25,
+    paddingTop: 10,
+  },
+
+statics
+-beginner(L-sit, handstand, elbow planche)
+--L-sit
+--handstand
+--elbow planche
+-Intermediate(flag, back lever, handstand press)
+--flag
+--back lever
+--handstand press
+-pro(full planche, front lever)
+--full planche
+---tuck planche
+---straddle planche
+---full planche
+--front lever
+basics
+dynamics
+
+      "eas": {
+        "projectId": "aaf7e14f-e0e0-4174-a455-db3d655959a9"
+      }
